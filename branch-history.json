@@ -1992970,7 +1992970,7 @@
   },
   {
     "date": "2026-11-29",
-    "timestamp": "2026-11-29T00:01:53",
+    "timestamp": "2026-11-29T23:11:53",
     "totals": {
       "total_repos": 788,
       "repos_with_branch": 767,
@@ -2021319,33 +2021319,6 @@
         ]
       },
       {
-        "repo": "contest2026_211_wufuyian",
-        "url": "https://github.com/open-vela/contest2026_211_wufuyian",
-        "branch_url": "https://github.com/open-vela/contest2026_211_wufuyian/tree/dev-ai-contest-2026",
-        "pr_total": 1,
-        "pr_open": 0,
-        "pr_merged": 1,
-        "pr_closed": 0,
-        "merged_pr_commits": 1,
-        "branch_commits": 4,
-        "contributors": 2,
-        "contributors_contest": 1,
-        "fork_heavy": false,
-        "prs": [
-          {
-            "number": 1,
-            "state": "closed",
-            "merged": true,
-            "user": "blueberry550w",
-            "title": "Add files via upload",
-            "url": "https://github.com/open-vela/contest2026_211_wufuyian/pull/1",
-            "created_at": "2026-10-19",
-            "merged_at": "2026-10-19",
-            "commits_url": "https://api.github.com/repos/open-vela/contest2026_211_wufuyian/pulls/1/commits"
-          }
-        ]
-      },
-      {
         "repo": "contest2026_210_weiguangshijie",
         "url": "https://github.com/open-vela/contest2026_210_weiguangshijie",
         "branch_url": "https://github.com/open-vela/contest2026_210_weiguangshijie/tree/dev-ai-contest-2026",
@@ -2021369,6 +2021342,33 @@
             "created_at": "2026-08-22",
             "merged_at": "2026-08-22",
             "commits_url": "https://api.github.com/repos/open-vela/contest2026_210_weiguangshijie/pulls/1/commits"
+          }
+        ]
+      },
+      {
+        "repo": "contest2026_211_wufuyian",
+        "url": "https://github.com/open-vela/contest2026_211_wufuyian",
+        "branch_url": "https://github.com/open-vela/contest2026_211_wufuyian/tree/dev-ai-contest-2026",
+        "pr_total": 1,
+        "pr_open": 0,
+        "pr_merged": 1,
+        "pr_closed": 0,
+        "merged_pr_commits": 1,
+        "branch_commits": 4,
+        "contributors": 2,
+        "contributors_contest": 1,
+        "fork_heavy": false,
+        "prs": [
+          {
+            "number": 1,
+            "state": "closed",
+            "merged": true,
+            "user": "blueberry550w",
+            "title": "Add files via upload",
+            "url": "https://github.com/open-vela/contest2026_211_wufuyian/pull/1",
+            "created_at": "2026-10-19",
+            "merged_at": "2026-10-19",
+            "commits_url": "https://api.github.com/repos/open-vela/contest2026_211_wufuyian/pulls/1/commits"
           }
         ]
       },
