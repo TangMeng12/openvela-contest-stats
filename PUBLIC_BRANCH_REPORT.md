@@ -1,26 +1,26 @@
 # openvela 公共仓库 dev-ai-contest-2026 分支 PR 统计
 
-> 最后更新时间: 2026-12-03T22:39:45.216996
+> 最后更新时间: 2026-12-04T22:40:22.649518
 
 ## 📊 总体统计
 
 | 指标 | 数量 |
 |------|------|
-| 总 PR 数 | **92** |
-| 已合入 (Merged) | **16** |
+| 总 PR 数 | **95** |
+| 已合入 (Merged) | **18** |
 | 待合入 (Open) | **38** |
-| 已关闭未合入 | **38** |
+| 已关闭未合入 | **39** |
 
 ## ✅ 已合入 PR 分布（按仓库）
 
 | 仓库 | 合入 PR 数 |
 |------|-----------|
-| [docs](https://github.com/open-vela/docs) | 8 |
+| [docs](https://github.com/open-vela/docs) | 9 |
 | [packages_ai_agent](https://github.com/open-vela/packages_ai_agent) | 4 |
-| [vendor_allwinnertech](https://github.com/open-vela/vendor_allwinnertech) | 2 |
+| [vendor_allwinnertech](https://github.com/open-vela/vendor_allwinnertech) | 3 |
 | [.claude](https://github.com/open-vela/.claude) | 1 |
 | [packages_demos](https://github.com/open-vela/packages_demos) | 1 |
-| **合计** | **16** |
+| **合计** | **18** |
 
 ## ⏳ 待合入 PR（需关注）
 
@@ -56,10 +56,10 @@
 | 28 | packages_ai_agent | #47 | Bletestfeat: agent voice pipeline, pet UI and heart-rate int... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/packages_ai_agent/pull/47) |
 | 29 | packages_ai_agent | #41 | dev-ai-contest-2026: ai_agent MCP 闭环编码、PC 侧编译 MCP、media 播放、r... | JUSTiceMaMo | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/41) |
 | 30 | packages_demos | #79 | feat: add MoonCat native recovery UI and remote inspection | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/packages_demos/pull/79) |
-| 31 | vendor_allwinnertech | #26 | feat(r528s3-mibox-x1): add nsh_workshop config with ai_agent... | CV-Bowen | 2026-12-02 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/26) |
-| 32 | vendor_allwinnertech | #25 | boards/h616: add Yuzuki Chameleon (H616) board support | duxingduo | 2026-11-23 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/25) |
-| 33 | vendor_allwinnertech | #22 | feat: enable Gemini S1 MoonCat contest configuration | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/22) |
-| 34 | vendor_gigadevice | #7 | boards/gd32f4/gd32f470v_start: FireEye board support (ADC/OL... | liu369369 | 2026-09-16 | [查看](https://github.com/open-vela/vendor_gigadevice/pull/7) |
+| 31 | vendor_allwinnertech | #25 | boards/h616: add Yuzuki Chameleon (H616) board support | duxingduo | 2026-11-23 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/25) |
+| 32 | vendor_allwinnertech | #22 | feat: enable Gemini S1 MoonCat contest configuration | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/22) |
+| 33 | vendor_gigadevice | #7 | boards/gd32f4/gd32f470v_start: FireEye board support (ADC/OL... | liu369369 | 2026-09-16 | [查看](https://github.com/open-vela/vendor_gigadevice/pull/7) |
+| 34 | vendor_openvela | #62 | feat(goldfish-arm64-v8a-ap): enable ai_agent and ai_hello | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/62) |
 | 35 | vendor_sifli | #40 | fix(sf32lb52): stabilize BT H4 transport, flash writes and h... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/vendor_sifli/pull/40) |
 | 36 | vendor_sifli | #37 | Contest/audcodec adc | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/37) |
 | 37 | vendor_sifli | #36 | boards/sf32lb52: CO5300 display-demo bring-up for contest te... | INKT-love | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/36) |
@@ -106,7 +106,8 @@
 | 35 | packages_ai_agent | #43 | Contest/agent voice | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/43) |
 | 36 | packages_ai_agent | #42 | Contest2026 124 ai agent | zealsoftstudio | 2026-09-18 | [查看](https://github.com/open-vela/packages_ai_agent/pull/42) |
 | 37 | packages_ai_agent | #40 | fix(ai_agent): 大请求体 TLS 写入、工具重复收尾与只读边界加固 | FoLeaf | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/40) |
-| 38 | vendor_st | #4 | test: probe PR capability | HonestQiao | 2026-11-21 | [查看](https://github.com/open-vela/vendor_st/pull/4) |
+| 38 | vendor_openvela | #61 | feat(goldfish-arm64-v8a-ap-ai-hello): add ai_agent + ai_hell... | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/61) |
+| 39 | vendor_st | #4 | test: probe PR capability | HonestQiao | 2026-11-21 | [查看](https://github.com/open-vela/vendor_st/pull/4) |
 
 ---
 
