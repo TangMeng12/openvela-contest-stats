@@ -1,6 +1,6 @@
 # openvela 公共仓库 dev-ai-contest-2026 分支 PR 统计
 
-> 最后更新时间: 2026-12-04T22:40:22.649518
+> 最后更新时间: 2026-12-05T22:55:45.382290
 
 ## 📊 总体统计
 
@@ -8,8 +8,8 @@
 |------|------|
 | 总 PR 数 | **95** |
 | 已合入 (Merged) | **18** |
-| 待合入 (Open) | **38** |
-| 已关闭未合入 | **39** |
+| 待合入 (Open) | **37** |
+| 已关闭未合入 | **40** |
 
 ## ✅ 已合入 PR 分布（按仓库）
 
@@ -48,22 +48,21 @@
 | 20 | nuttx | #409 | boards/stm32h750b-dk: add VelaGuard extension board and defc... | FoLeaf | 2026-10-28 | [查看](https://github.com/open-vela/nuttx/pull/409) |
 | 21 | nuttx | #408 | boards/stm32h750b-dk: add QSPI XIP boot support | FoLeaf | 2026-10-28 | [查看](https://github.com/open-vela/nuttx/pull/408) |
 | 22 | nuttx-apps | #141 | 龙芯队 nuttx-apps 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-11-04 | [查看](https://github.com/open-vela/nuttx-apps/pull/141) |
-| 23 | nuttx-apps | #140 | netutils: ESP8266 LESP compat, carrier DHCP renew and ping s... | FoLeaf | 2026-10-28 | [查看](https://github.com/open-vela/nuttx-apps/pull/140) |
-| 24 | nuttx_libs_libxx_libcxx | #5 | 龙芯队 nuttx_libs_libxx_libcxx 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx_libs_libxx_libcxx/pull/5) |
-| 25 | packages_ai_agent | #50 | agent: voice operations assistant, TLS transport hardening a... | FoLeaf | 2026-11-05 | [查看](https://github.com/open-vela/packages_ai_agent/pull/50) |
-| 26 | packages_ai_agent | #49 | feat(ai_agent): AI-VOX3 desktop companion finals build | uhh27 | 2026-11-04 | [查看](https://github.com/open-vela/packages_ai_agent/pull/49) |
-| 27 | packages_ai_agent | #48 | 龙芯队 packages_ai_agent 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-11-04 | [查看](https://github.com/open-vela/packages_ai_agent/pull/48) |
-| 28 | packages_ai_agent | #47 | Bletestfeat: agent voice pipeline, pet UI and heart-rate int... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/packages_ai_agent/pull/47) |
-| 29 | packages_ai_agent | #41 | dev-ai-contest-2026: ai_agent MCP 闭环编码、PC 侧编译 MCP、media 播放、r... | JUSTiceMaMo | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/41) |
-| 30 | packages_demos | #79 | feat: add MoonCat native recovery UI and remote inspection | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/packages_demos/pull/79) |
-| 31 | vendor_allwinnertech | #25 | boards/h616: add Yuzuki Chameleon (H616) board support | duxingduo | 2026-11-23 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/25) |
-| 32 | vendor_allwinnertech | #22 | feat: enable Gemini S1 MoonCat contest configuration | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/22) |
-| 33 | vendor_gigadevice | #7 | boards/gd32f4/gd32f470v_start: FireEye board support (ADC/OL... | liu369369 | 2026-09-16 | [查看](https://github.com/open-vela/vendor_gigadevice/pull/7) |
-| 34 | vendor_openvela | #62 | feat(goldfish-arm64-v8a-ap): enable ai_agent and ai_hello | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/62) |
-| 35 | vendor_sifli | #40 | fix(sf32lb52): stabilize BT H4 transport, flash writes and h... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/vendor_sifli/pull/40) |
-| 36 | vendor_sifli | #37 | Contest/audcodec adc | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/37) |
-| 37 | vendor_sifli | #36 | boards/sf32lb52: CO5300 display-demo bring-up for contest te... | INKT-love | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/36) |
-| 38 | vendor_sifli | #35 | sf32lb52: prepare Huangshan IMU and v28 boot support | yangshuxuan1024 | 2026-09-18 | [查看](https://github.com/open-vela/vendor_sifli/pull/35) |
+| 23 | nuttx_libs_libxx_libcxx | #5 | 龙芯队 nuttx_libs_libxx_libcxx 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx_libs_libxx_libcxx/pull/5) |
+| 24 | packages_ai_agent | #50 | agent: voice operations assistant, TLS transport hardening a... | FoLeaf | 2026-11-05 | [查看](https://github.com/open-vela/packages_ai_agent/pull/50) |
+| 25 | packages_ai_agent | #49 | feat(ai_agent): AI-VOX3 desktop companion finals build | uhh27 | 2026-11-04 | [查看](https://github.com/open-vela/packages_ai_agent/pull/49) |
+| 26 | packages_ai_agent | #48 | 龙芯队 packages_ai_agent 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-11-04 | [查看](https://github.com/open-vela/packages_ai_agent/pull/48) |
+| 27 | packages_ai_agent | #47 | Bletestfeat: agent voice pipeline, pet UI and heart-rate int... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/packages_ai_agent/pull/47) |
+| 28 | packages_ai_agent | #41 | dev-ai-contest-2026: ai_agent MCP 闭环编码、PC 侧编译 MCP、media 播放、r... | JUSTiceMaMo | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/41) |
+| 29 | packages_demos | #79 | feat: add MoonCat native recovery UI and remote inspection | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/packages_demos/pull/79) |
+| 30 | vendor_allwinnertech | #25 | boards/h616: add Yuzuki Chameleon (H616) board support | duxingduo | 2026-11-23 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/25) |
+| 31 | vendor_allwinnertech | #22 | feat: enable Gemini S1 MoonCat contest configuration | QinXi-ai | 2026-09-19 | [查看](https://github.com/open-vela/vendor_allwinnertech/pull/22) |
+| 32 | vendor_gigadevice | #7 | boards/gd32f4/gd32f470v_start: FireEye board support (ADC/OL... | liu369369 | 2026-09-16 | [查看](https://github.com/open-vela/vendor_gigadevice/pull/7) |
+| 33 | vendor_openvela | #62 | feat(goldfish-arm64-v8a-ap): enable ai_agent and ai_hello | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/62) |
+| 34 | vendor_sifli | #40 | fix(sf32lb52): stabilize BT H4 transport, flash writes and h... | Sen70s | 2026-11-03 | [查看](https://github.com/open-vela/vendor_sifli/pull/40) |
+| 35 | vendor_sifli | #37 | Contest/audcodec adc | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/37) |
+| 36 | vendor_sifli | #36 | boards/sf32lb52: CO5300 display-demo bring-up for contest te... | INKT-love | 2026-09-19 | [查看](https://github.com/open-vela/vendor_sifli/pull/36) |
+| 37 | vendor_sifli | #35 | sf32lb52: prepare Huangshan IMU and v28 boot support | yangshuxuan1024 | 2026-09-18 | [查看](https://github.com/open-vela/vendor_sifli/pull/35) |
 
 ## ❌ 已关闭未合入 PR
 
@@ -88,26 +87,27 @@
 | 17 | nuttx | #384 | fix(sched/wdog): rebuild the active list when it was found c... | FoLeaf | 2026-09-16 | [查看](https://github.com/open-vela/nuttx/pull/384) |
 | 18 | nuttx | #383 | arch/gd32f4: 补齐 GD32F407 芯片分发与 w5500 驱动日志调整 | liu369369 | 2026-09-16 | [查看](https://github.com/open-vela/nuttx/pull/383) |
 | 19 | nuttx | #382 | Rk3588 evb7 v11 | C-Ackerman | 2026-09-15 | [查看](https://github.com/open-vela/nuttx/pull/382) |
-| 20 | nuttx-apps | #137 | feat: add campreview/campilot apps | Joneyao | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/137) |
-| 21 | nuttx-apps | #136 | 龙芯队 nuttx-apps 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/136) |
-| 22 | nuttx-apps | #135 | 龙芯队 nuttx-apps 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/135) |
-| 23 | nuttx-apps | #134 | 龙芯队nuttx 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/134) |
-| 24 | nuttx-apps | #133 | mbedtls: use -isystem for include paths; wapi: clear key mat... | 999111klj | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/133) |
-| 25 | nuttx-apps | #132 | tflitemicro: drop the ruy dependency | Sen70s | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/132) |
-| 26 | nuttx-apps | #131 | feat: add Function-EV LVGL console and outbound UI | supei-1 | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/131) |
-| 27 | nuttx-apps | #130 | netinit: add runtime IPv4 policy and carrier polling | 3181619934 | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/130) |
-| 28 | nuttx-apps | #129 | Contest/pppd null modem | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/129) |
-| 29 | nuttx-apps | #128 | Contest2026 124 net init | zealsoftstudio | 2026-09-18 | [查看](https://github.com/open-vela/nuttx-apps/pull/128) |
-| 30 | nuttx-apps | #127 | Rk3588 evb7 v11 | C-Ackerman | 2026-09-15 | [查看](https://github.com/open-vela/nuttx-apps/pull/127) |
-| 31 | nuttx_libs_libxx_libcxx | #4 | 龙芯队 nuttx_libs_libxx_libcxx  仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx_libs_libxx_libcxx/pull/4) |
-| 32 | packages_ai_agent | #46 | feat: add Alive Guardian safety workflow | 24khuangjinxianyu-creator | 2026-09-20 | [查看](https://github.com/open-vela/packages_ai_agent/pull/46) |
-| 33 | packages_ai_agent | #45 | Bletest | Sen70s | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/45) |
-| 34 | packages_ai_agent | #44 | agent: detect chunked body completion by chunk size, use a m... | 3181619934 | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/44) |
-| 35 | packages_ai_agent | #43 | Contest/agent voice | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/43) |
-| 36 | packages_ai_agent | #42 | Contest2026 124 ai agent | zealsoftstudio | 2026-09-18 | [查看](https://github.com/open-vela/packages_ai_agent/pull/42) |
-| 37 | packages_ai_agent | #40 | fix(ai_agent): 大请求体 TLS 写入、工具重复收尾与只读边界加固 | FoLeaf | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/40) |
-| 38 | vendor_openvela | #61 | feat(goldfish-arm64-v8a-ap-ai-hello): add ai_agent + ai_hell... | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/61) |
-| 39 | vendor_st | #4 | test: probe PR capability | HonestQiao | 2026-11-21 | [查看](https://github.com/open-vela/vendor_st/pull/4) |
+| 20 | nuttx-apps | #140 | netutils: ESP8266 LESP compat, carrier DHCP renew and ping s... | FoLeaf | 2026-10-28 | [查看](https://github.com/open-vela/nuttx-apps/pull/140) |
+| 21 | nuttx-apps | #137 | feat: add campreview/campilot apps | Joneyao | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/137) |
+| 22 | nuttx-apps | #136 | 龙芯队 nuttx-apps 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/136) |
+| 23 | nuttx-apps | #135 | 龙芯队 nuttx-apps 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/135) |
+| 24 | nuttx-apps | #134 | 龙芯队nuttx 仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/134) |
+| 25 | nuttx-apps | #133 | mbedtls: use -isystem for include paths; wapi: clear key mat... | 999111klj | 2026-09-20 | [查看](https://github.com/open-vela/nuttx-apps/pull/133) |
+| 26 | nuttx-apps | #132 | tflitemicro: drop the ruy dependency | Sen70s | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/132) |
+| 27 | nuttx-apps | #131 | feat: add Function-EV LVGL console and outbound UI | supei-1 | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/131) |
+| 28 | nuttx-apps | #130 | netinit: add runtime IPv4 policy and carrier polling | 3181619934 | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/130) |
+| 29 | nuttx-apps | #129 | Contest/pppd null modem | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/nuttx-apps/pull/129) |
+| 30 | nuttx-apps | #128 | Contest2026 124 net init | zealsoftstudio | 2026-09-18 | [查看](https://github.com/open-vela/nuttx-apps/pull/128) |
+| 31 | nuttx-apps | #127 | Rk3588 evb7 v11 | C-Ackerman | 2026-09-15 | [查看](https://github.com/open-vela/nuttx-apps/pull/127) |
+| 32 | nuttx_libs_libxx_libcxx | #4 | 龙芯队 nuttx_libs_libxx_libcxx  仓库改动 contest2026_479_longxindui | lingluan9 | 2026-09-20 | [查看](https://github.com/open-vela/nuttx_libs_libxx_libcxx/pull/4) |
+| 33 | packages_ai_agent | #46 | feat: add Alive Guardian safety workflow | 24khuangjinxianyu-creator | 2026-09-20 | [查看](https://github.com/open-vela/packages_ai_agent/pull/46) |
+| 34 | packages_ai_agent | #45 | Bletest | Sen70s | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/45) |
+| 35 | packages_ai_agent | #44 | agent: detect chunked body completion by chunk size, use a m... | 3181619934 | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/44) |
+| 36 | packages_ai_agent | #43 | Contest/agent voice | Oliweitz | 2026-09-19 | [查看](https://github.com/open-vela/packages_ai_agent/pull/43) |
+| 37 | packages_ai_agent | #42 | Contest2026 124 ai agent | zealsoftstudio | 2026-09-18 | [查看](https://github.com/open-vela/packages_ai_agent/pull/42) |
+| 38 | packages_ai_agent | #40 | fix(ai_agent): 大请求体 TLS 写入、工具重复收尾与只读边界加固 | FoLeaf | 2026-09-17 | [查看](https://github.com/open-vela/packages_ai_agent/pull/40) |
+| 39 | vendor_openvela | #61 | feat(goldfish-arm64-v8a-ap-ai-hello): add ai_agent + ai_hell... | CV-Bowen | 2026-12-04 | [查看](https://github.com/open-vela/vendor_openvela/pull/61) |
+| 40 | vendor_st | #4 | test: probe PR capability | HonestQiao | 2026-11-21 | [查看](https://github.com/open-vela/vendor_st/pull/4) |
 
 ---
 
